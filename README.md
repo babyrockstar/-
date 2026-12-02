@@ -36,3 +36,12 @@ GitHub Pages는 저장소 Settings → Pages → Deploy from a branch → main �
 ## 이미지 및 권리 안내
 
 선수 사진은 KBO 등 외부 이미지 서버에서 불러옵니다. 사진 및 구단 관련 권리는 각 권리자에게 있으며, 본 프로젝트는 KBO 또는 한화 이글스의 공식 서비스가 아닙니다. 공개 서비스 운영 전 이미지 이용 조건을 확인해야 합니다. 외부 서버 정책에 따라 일부 사진이 표시되지 않을 수 있습니다.
+
+## 구단별 게임
+
+- [EAGLES MATCH — 한화 이글스](https://babyrockstar.github.io/-/eagles-match.html)
+- [TIGERS MATCH — KIA 타이거즈](https://babyrockstar.github.io/-/tigers-match.html)
+- [DAEJEON MATCH — 대전하나시티즌](https://babyrockstar.github.io/-/daejeon-match.html)
+- [JEONBUK MATCH — 전북 현대 모터스](https://babyrockstar.github.io/-/jeonbuk-match.html)
+
+축구 버전은 K리그 외부 프로필 사진을 사용하며 사진 및 구단 관련 권리는 각 권리자에게 있습니다.
